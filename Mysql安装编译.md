@@ -149,6 +149,6 @@ mysql> UPDATE user SET Password = PASSWORD('newpass') WHERE user = 'root';
 
 ## Q3: 远程登录不上
 各种登录不上，各种设置权限用户，不管用~ 最后老司机指路 登录端口号没加
-登录命令+ ==-P6000== 解决
+登录命令+ P6000 解决
 
 
